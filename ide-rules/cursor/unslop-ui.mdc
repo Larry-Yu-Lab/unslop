@@ -1,0 +1,14 @@
+---
+description: UI and web design anti-slop rules for frontend components and stylesheets.
+globs: "**/*.{tsx,jsx,vue,svelte,css,scss,html}"
+alwaysApply: false
+---
+
+# Unslop UI Rules
+
+- Use a 60/30/10 palette: neutral canvas, subtle surface separation (1px hairline borders or tonal steps), and one functional accent.
+- Ban purple-to-cyan gradients, neon dark-mode glow blobs, and glassmorphism on standard content cards.
+- Break the centered `✨ pill badge -> gradient headline -> 3 icon-circle cards` SaaS template; use domain-appropriate asymmetry, hairline dividers, and open spacing.
+- Choose intentional fonts (avoid unstyled Inter everywhere), tight display tracking (`-0.02em` to `-0.04em`), `60–75ch` body measure, and `font-variant-numeric: tabular-nums` on numeric data.
+- Keep transitions crisp (`150–200ms`); avoid `hover:scale-105` card bounce and sparkle icons on non-AI features.
+- Style focus-visible, empty, loading, and error states with realistic domain sample data.

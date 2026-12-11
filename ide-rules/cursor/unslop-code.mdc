@@ -1,0 +1,14 @@
+---
+description: Code and architecture anti-slop rules for source files.
+globs: "**/*.{ts,tsx,js,jsx,py,go,rs,java,rb,swift,kt}"
+alwaysApply: false
+---
+
+# Unslop Code Rules
+
+- Read neighboring modules first and match existing patterns, error types, and project helpers.
+- Write direct functions and plain types; do not create single-use `Factory`, `Manager`, `Provider`, or `Service` wrappers.
+- Comments explain **why** (invariants, edge cases, external API quirks), never **what** the next line does.
+- Do not write JSDoc or docstrings that merely restate parameter and return types already visible in the signature.
+- Ban decorative section banner comments (`// === HELPERS ===`), empty or `return null` `catch` blocks, dead imports, and placeholder stubs.
+- Keep edits tightly scoped to the requested task and preserve unrelated existing comments.

@@ -1,0 +1,13 @@
+---
+description: Writing and documentation anti-slop rules for Markdown and text files.
+globs: "**/*.{md,mdx,txt}"
+alwaysApply: false
+---
+
+# Unslop Writing Rules
+
+- Start directly with the claim, answer, or exact command; cut warm-up openers and hollow closing summary paragraphs.
+- Use concrete nouns and active verbs; vary sentence length.
+- Ban: `delve`, `elevate`, `supercharge`, `revolutionize`, `game-changer`, `seamless`, `cutting-edge`, `tapestry`, `beacon`, `testament`, `unlock the power`, `fast-paced`, `paramount`, `underscore`, `foster`, `embark`, `spearhead`.
+- Ban `"It's not just X — it's Y"` pivots, forced Rule-of-Three lists, em-dash overload (max 1 per paragraph), and repeated `**Bold:** explanation` bullet walls.
+- State prerequisites, constraints, and failure modes plainly; do not use decorative emoji headings or bullets.

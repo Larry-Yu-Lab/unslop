@@ -1,0 +1,12 @@
+---
+description: Core anti-slop standards applied across all files in the workspace.
+alwaysApply: true
+---
+
+# Unslop Core Standards
+
+- Match the existing repository's conventions, naming, and architecture before introducing anything new.
+- Commit to one specific aesthetic, voice, or design choice rather than blending generic templates.
+- State trade-offs, limits, and errors explicitly; never fabricate metrics, citations, testimonials, or placeholder names (`Acme`, `TechFlow`, `Sarah Chen`, `John Doe`).
+- Never use decorative emojis (`🚀`, `✨`, `🔥`, `💡`, `🎯`) in headings, bullet lists, UI chrome, or diagram nodes.
+- Never leave placeholder stubs (`// TODO: implement`) or speculative abstractions for single call sites.

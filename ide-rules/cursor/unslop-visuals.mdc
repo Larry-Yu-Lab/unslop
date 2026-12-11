@@ -1,0 +1,13 @@
+---
+description: Diagram and visual anti-slop rules for Mermaid and SVG files.
+globs: "**/*.{mmd,mermaid,svg}"
+alwaysApply: false
+---
+
+# Unslop Visual Rules
+
+- Cap each diagram at 8–10 nodes; split larger architectures into an overview plus focused subsystem diagrams.
+- Use one consistent flow direction (`LR` or `TD`) and minimize crossing connectors.
+- Label every edge with the specific action, payload, or protocol (`POST /orders`, `reads replica`).
+- Use neutral node fills (`#f8fafc` / `#18181b` with `1px` borders) and at most one accent color for the focal path; ban rainbow palettes.
+- Never include emojis in node labels or legends.
